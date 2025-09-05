@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amiable J & PE Kenya Limited Application Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Override Tailwind for print media */
+        @media print {
+            .no-print {
+                display: none;
+            }
+
+            .print-form {
+                background-color: transparent !important;
+                box-shadow: none !important;
+                border-radius: 0 !important;
+                border: none !important;
+                width: 100% !important;
+                padding: 0 !important;
+            }
+
+            .break-after {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+    <div class="print-form bg-white rounded-xl shadow-lg p-6 max-w-4xl w-full my-8">
+
+        <!-- Header Section -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-800">Amiable J & PE Kenya Limited</h1>
+            <p class="text-sm sm:text-base text-slate-500 mt-1">Juba, South Sudan</p>
+            <h2 class="text-xl sm:text-2xl font-bold text-blue-600 mt-4">APPLICATION FORM</h2>
+            <div class="mt-4">
+                <label for="job_code" class="block text-sm font-medium text-slate-700">JOB CODE:</label>
+                <input type="text" id="job_code" name="job_code" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm sm:text-base p-2" placeholder="Enter Job Code">
+            </div>
+        </div>
+
+        <p class="text-xs text-slate-500 mb-6 border-l-4 border-blue-500 pl-3">
+            Please answer each question by ticking the box or typing with a keyboard. Read carefully and follow all instructions.
+        </p>
+
+        <form action="https://formspree.io/f/xeolppyk" method="POST" id="applicationForm" class="space-y-6">
+
+            <!-- Personal Information Section -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                    <label for="candidate_name" class="block text-sm font-medium text-slate-700">1. Candidate Name</label>
+                    <input type="text" id="candidate_name" name="candidate_name" required class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="date_of_birth" class="block text-sm font-medium text-slate-700">2. Date of Birth (DD/MM/YYYY)</label>
+                    <input type="text" id="date_of_birth" name="date_of_birth" placeholder="DD/MM/YYYY" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="place_of_birth" class="block text-sm font-medium text-slate-700">3. Place of Birth</label>
+                    <input type="text" id="place_of_birth" name="place_of_birth" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="nationality" class="block text-sm font-medium text-slate-700">4. Nationality</label>
+                    <input type="text" id="nationality" name="nationality" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="gender" class="block text-sm font-medium text-slate-700">5. Gender</label>
+                    <select id="gender" name="gender" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Marital Status -->
+            <div class="mt-6">
+                <p class="text-sm font-medium text-slate-700">6. Marital Status</p>
+                <div class="mt-2 grid grid-cols-2 sm:grid-cols-5 gap-4">
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="marital_status" value="single" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">Single</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="marital_status" value="married" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">Married</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="marital_status" value="separated" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">Separated</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="marital_status" value="widower" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">Widow(er)</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="marital_status" value="divorced" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">Divorced</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Address and Contact Info -->
+            <div class="mt-6 space-y-4">
+                <div>
+                    <label for="permanent_address" class="block text-sm font-medium text-slate-700">7. Permanent Address:</label>
+                    <textarea id="permanent_address" name="permanent_address" rows="3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2"></textarea>
+                </div>
+                <div>
+                    <label for="present_address" class="block text-sm font-medium text-slate-700">8. Present Address:</label>
+                    <textarea id="present_address" name="present_address" rows="3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2"></textarea>
+                </div>
+                <div>
+                    <label for="telephone_number" class="block text-sm font-medium text-slate-700">9. Telephone Number:</label>
+                    <input type="tel" id="telephone_number" name="telephone_number" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="whatsapp_number" class="block text-sm font-medium text-slate-700">10. WhatsApp Number:</label>
+                    <input type="tel" id="whatsapp_number" name="whatsapp_number" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="email_address" class="block text-sm font-medium text-slate-700">11. Email Address:</label>
+                    <input type="email" id="email_address" name="email_address" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+            </div>
+
+            <!-- Employment and Relatives -->
+            <div class="mt-6 space-y-4">
+                <p class="text-sm font-medium text-slate-700">12. Are you currently working for any Government Sector or any organization?</p>
+                <div class="flex items-center space-x-4">
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="current_employment" value="yes" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded" onclick="toggleDetails('current_employment_details', true)">
+                        <span class="ml-2 text-sm text-slate-700">YES</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="current_employment" value="no" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded" onclick="toggleDetails('current_employment_details', false)">
+                        <span class="ml-2 text-sm text-slate-700">NO</span>
+                    </label>
+                </div>
+                <div id="current_employment_details" class="hidden pl-6 border-l-2 border-slate-200">
+                    <div class="space-y-4">
+                        <label for="employer_info" class="block text-sm font-medium text-slate-700">If yes, please provide the following information:</label>
+                        <input type="text" id="employer_info" name="employer_info" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2" placeholder="Employer Information">
+                    </div>
+                </div>
+
+                <p class="text-sm font-medium text-slate-700">13. Are any of your relatives employed by a public institution?</p>
+                <div class="flex items-center space-x-4">
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="relatives_employment" value="yes" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded" onclick="toggleDetails('relatives_employment_details', true)">
+                        <span class="ml-2 text-sm text-slate-700">YES</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="relatives_employment" value="no" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded" onclick="toggleDetails('relatives_employment_details', false)">
+                        <span class="ml-2 text-sm text-slate-700">NO</span>
+                    </label>
+                </div>
+                <div id="relatives_employment_details" class="hidden pl-6 border-l-2 border-slate-200">
+                    <div class="space-y-4">
+                        <p class="text-sm font-medium text-slate-700">If yes, give the following information:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="relative_name" class="block text-sm font-medium text-slate-700">Name</label>
+                                <input type="text" id="relative_name" name="relative_name" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                            </div>
+                            <div>
+                                <label for="relative_relationship" class="block text-sm font-medium text-slate-700">Relationship</label>
+                                <input type="text" id="relative_relationship" name="relative_relationship" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                            </div>
+                            <div>
+                                <label for="organization_name" class="block text-sm font-medium text-slate-700">Name of International Organization</label>
+                                <input type="text" id="organization_name" name="organization_name" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Position and Languages -->
+            <div class="mt-6 space-y-4">
+                <div>
+                    <label for="position_applying_for" class="block text-sm font-medium text-slate-700">14. Which Position are you applying for (Write the exact title):</label>
+                    <input type="text" id="position_applying_for" name="position_applying_for" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+                <div>
+                    <label for="mother_tongue" class="block text-sm font-medium text-slate-700">15. KNOWLEDGE OF LANGUAGES. What is your mother tongue?</label>
+                    <input type="text" id="mother_tongue" name="mother_tongue" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                </div>
+            </div>
+
+            <!-- Education Section -->
+            <div class="mt-6">
+                <p class="text-sm font-medium text-slate-700">16. EDUCATION. Give full details -- N.B. Starting with your current Education, please list the education you have completed by giving the exact name of the institution and the title of the certificate you completed.</p>
+                <div id="education_container" class="space-y-4 mt-2">
+                    <!-- Education blocks will be added here dynamically -->
+                </div>
+                <button type="button" onclick="addEducationBlock()" class="mt-4 px-4 py-2 bg-slate-200 text-slate-700 rounded-md hover:bg-slate-300 transition-colors duration-200 text-sm font-medium">Add another Education Record</button>
+            </div>
+            
+            <!-- Employment Record Section -->
+            <div class="mt-6">
+                <p class="text-sm font-medium text-slate-700">17. EMPLOYMENT RECORD: Starting with your present post, list in reverse order every employment you have had. Use a separate block for each post.</p>
+                <div id="employment_container" class="space-y-6 mt-2">
+                    <!-- Employment blocks will be added here dynamically -->
+                </div>
+                <button type="button" onclick="addEmploymentBlock()" class="mt-4 px-4 py-2 bg-slate-200 text-slate-700 rounded-md hover:bg-slate-300 transition-colors duration-200 text-sm font-medium">Add another Employment Record</button>
+            </div>
+
+            <!-- Employer Inquiry and References -->
+            <div class="mt-6 space-y-4">
+                <p class="text-sm font-medium text-slate-700">18. Have you any objections to our making inquiries of your present employer?</p>
+                <div class="flex items-center space-x-4">
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="objection_inquiries" value="yes" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">YES</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="objection_inquiries" value="no" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-slate-300 rounded">
+                        <span class="ml-2 text-sm text-slate-700">NO</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="mt-6">
+                <p class="text-sm font-medium text-slate-700">19. REFERENCES: List three persons, not related to you, who are familiar with your character and qualifications.</p>
+                <div id="references_container" class="space-y-4 mt-2">
+                    <div class="reference-block p-4 border rounded-md border-slate-200 bg-slate-50">
+                        <h4 class="text-sm font-bold text-slate-800">Reference 1</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
+                            <div>
+                                <label for="referee_name_1" class="block text-xs font-medium text-slate-700">Name of the referee</label>
+                                <input type="text" id="referee_name_1" name="referee_name_1" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_relationship_1" class="block text-xs font-medium text-slate-700">Relationship</label>
+                                <input type="text" id="referee_relationship_1" name="referee_relationship_1" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_contact_1" class="block text-xs font-medium text-slate-700">Contact Information</label>
+                                <input type="text" id="referee_contact_1" name="referee_contact_1" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reference-block p-4 border rounded-md border-slate-200 bg-slate-50">
+                        <h4 class="text-sm font-bold text-slate-800">Reference 2</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
+                            <div>
+                                <label for="referee_name_2" class="block text-xs font-medium text-slate-700">Name of the referee</label>
+                                <input type="text" id="referee_name_2" name="referee_name_2" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_relationship_2" class="block text-xs font-medium text-slate-700">Relationship</label>
+                                <input type="text" id="referee_relationship_2" name="referee_relationship_2" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_contact_2" class="block text-xs font-medium text-slate-700">Contact Information</label>
+                                <input type="text" id="referee_contact_2" name="referee_contact_2" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reference-block p-4 border rounded-md border-slate-200 bg-slate-50">
+                        <h4 class="text-sm font-bold text-slate-800">Reference 3</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
+                            <div>
+                                <label for="referee_name_3" class="block text-xs font-medium text-slate-700">Name of the referee</label>
+                                <input type="text" id="referee_name_3" name="referee_name_3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_relationship_3" class="block text-xs font-medium text-slate-700">Relationship</label>
+                                <input type="text" id="referee_relationship_3" name="referee_relationship_3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                            <div>
+                                <label for="referee_contact_3" class="block text-xs font-medium text-slate-700">Contact Information</label>
+                                <input type="text" id="referee_contact_3" name="referee_contact_3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2 text-sm">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Signature and Certification -->
+            <div class="mt-6">
+                <p class="text-sm text-slate-700">20. I certify that the statements made by me in answering the foregoing questions are true, complete and correct to the best of my knowledge and belief. I understand that any misrepresentation or material omission made on this application form will lead to termination from the Program.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                    <div>
+                        <label for="certification_date" class="block text-sm font-medium text-slate-700">DATE (DD/MM/YYYY):</label>
+                        <input type="text" id="certification_date" name="certification_date" placeholder="DD/MM/YYYY" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                    </div>
+                    <div>
+                        <label for="signature" class="block text-sm font-medium text-slate-700">Signature:</label>
+                        <input type="text" id="signature" name="signature" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 p-2">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Submit Button -->
+            <div class="mt-8 pt-6 border-t border-slate-200">
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-md shadow-md hover:bg-blue-700 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                    Submit Application
+                </button>
+            </div>
+        </form>
+
+        <!-- Message Box for Alerts -->
+        <div id="messageBox" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden items-center justify-center p-4">
+            <div class="bg-white rounded-lg shadow-xl p-6 w-full max-w-sm text-center">
+                <p id="messageText" class="text-lg font-medium text-slate-800 mb-4"></p>
+                <button onclick="hideMessageBox()" class="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                    OK
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Global variables for dynamic counters
+        let employmentCount = 0;
+        let educationCount = 0;
+
+        // Function to show a custom message box instead of alert()
+        function showMessageBox(message) {
+            const messageBox = document.getElementById('messageBox');
+            const messageText = document.getElementById('messageText');
+            messageText.textContent = message;
+            messageBox.classList.remove('hidden');
+            messageBox.classList.add('flex');
+        }
+
+        // Function to hide the custom message box
+        function hideMessageBox() {
+            const messageBox = document.getElementById('messageBox');
+            messageBox.classList.remove('flex');
+            messageBox.classList.add('hidden');
+        }
+
+        // Function to toggle display of details sections
+        function toggleDetails(elementId, isVisible) {
+            const element = document.getElementById(elementId);
+            if (isVisible) {
+                element.classList.remove('hidden');
+            } else {
+                element.classList.add('hidden');
+            }
+        }
+
+        // Dynamically add a new employment record block
+        function addEmploymentBlock() {
+            employmentCount++;
+            const container = document.getElementById('employment_container');
+            const newBlock = document.createElement('div');
+            newBlock.className = 'employment-block p-4 border rounded-md border-slate-200 bg-slate-50 relative';
+            newBlock.innerHTML = `
+                <h4 class="text-sm font-bold text-slate-800">Employment Record ${employmentCount}</h4>
+                <button type="button" onclick="removeBlock(this)" class="absolute top-2 right-2 text-slate-400 hover:text-red-500 transition-colors duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                    <div>
+                        <label for="emp_from_${employmentCount}" class="block text-xs font-medium text-slate-700">From (Month/Year)</label>
+                        <input type="text" id="emp_from_${employmentCount}" name="emp_from_${employmentCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div>
+                        <label for="emp_to_${employmentCount}" class="block text-xs font-medium text-slate-700">To (Month/Year)</label>
+                        <input type="text" id="emp_to_${employmentCount}" name="emp_to_${employmentCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="job_title_${employmentCount}" class="block text-xs font-medium text-slate-700">Job Title</label>
+                        <input type="text" id="job_title_${employmentCount}" name="job_title_${employmentCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="employer_name_${employmentCount}" class="block text-xs font-medium text-slate-700">Name of Employer</label>
+                        <input type="text" id="employer_name_${employmentCount}" name="employer_name_${employmentCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="employer_address_${employmentCount}" class="block text-xs font-medium text-slate-700">Address of Employer</label>
+                        <input type="text" id="employer_address_${employmentCount}" name="employer_address_${employmentCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="duties_${employmentCount}" class="block text-xs font-medium text-slate-700">Description of your duties</label>
+                        <textarea id="duties_${employmentCount}" name="duties_${employmentCount}" rows="3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm"></textarea>
+                    </div>
+                </div>
+            `;
+            container.appendChild(newBlock);
+        }
+
+        // Dynamically add a new education record block
+        function addEducationBlock() {
+            educationCount++;
+            const container = document.getElementById('education_container');
+            const newBlock = document.createElement('div');
+            newBlock.className = 'education-block p-4 border rounded-md border-slate-200 bg-slate-50 relative';
+            newBlock.innerHTML = `
+                <h4 class="text-sm font-bold text-slate-800">Education Record ${educationCount}</h4>
+                <button type="button" onclick="removeBlock(this)" class="absolute top-2 right-2 text-slate-400 hover:text-red-500 transition-colors duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                    <div class="sm:col-span-2">
+                        <label for="school_name_${educationCount}" class="block text-xs font-medium text-slate-700">Name, place, and country of the University/school completed</label>
+                        <input type="text" id="school_name_${educationCount}" name="school_name_${educationCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div>
+                        <label for="edu_from_${educationCount}" class="block text-xs font-medium text-slate-700">Years attended (From)</label>
+                        <input type="text" id="edu_from_${educationCount}" name="edu_from_${educationCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div>
+                        <label for="edu_to_${educationCount}" class="block text-xs font-medium text-slate-700">Years attended (To)</label>
+                        <input type="text" id="edu_to_${educationCount}" name="edu_to_${educationCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="degree_distinction_${educationCount}" class="block text-xs font-medium text-slate-700">Degrees and academic distinctions</label>
+                        <input type="text" id="degree_distinction_${educationCount}" name="degree_distinction_${educationCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="course_study_${educationCount}" class="block text-xs font-medium text-slate-700">Main course of study</label>
+                        <input type="text" id="course_study_${educationCount}" name="course_study_${educationCount}" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm p-2 text-sm">
+                    </div>
+                </div>
+            `;
+            container.appendChild(newBlock);
+        }
+
+        // Remove a dynamic block
+        function removeBlock(button) {
+            const block = button.closest('.employment-block') || button.closest('.education-block');
+            if (block) {
+                block.remove();
+            }
+        }
+
+        // Call functions to add initial empty blocks on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            addEducationBlock();
+            addEmploymentBlock();
+        });
+
+        // Handle form submission (optional, for demonstration)
+        // document.getElementById('applicationForm').addEventListener('submit', function(event) {
+        //     event.preventDefault();
+        //     showMessageBox('Form submitted successfully! (This is a demo and does not save your data.)');
+        //     // Here you would typically handle form data, e.g., send it to a server.
+        //     // For example: const formData = new FormData(this);
+        //     // and then an API call: fetch('/api/submit-form', { method: 'POST', body: formData });
+        // });
+    </script>
+</body>
+</html>
